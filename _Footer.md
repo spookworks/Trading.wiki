@@ -1,0 +1,1 @@
+All information is for educational purposes.  Any trade decisions are your own and entered at your own risk.  Trading involves risk and only risk capital should be used for trading.
